@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Euforia Radio</string>
+    <string name="title">Euforia Radio Streaming</string>
+    <string name="streaming_url">Fuente: %1$s</string>
+</resources>
